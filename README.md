@@ -1,40 +1,34 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=220&section=header&text=Hansika%20Vig&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20Student%20%7C%20Web%20Developer%20%7C%20Data%20Analytics%20Enthusiast&descSize=16&descAlignY=58" width="100%" alt="Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F75C7E,50:C471ED,100:12C2E9&height=230&section=header&text=Hansika%20Vig&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%F0%9F%92%BB%20Computer%20Engineering%20Student%20%7C%20Web%20Developer%20%7C%20Data%20Analytics%20Enthusiast%20%F0%9F%8C%B8&descSize=16&descAlignY=60" width="100%" alt="Header"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+Into+Reality+%F0%9F%9A%80;Next.js+%7C+React+%7C+JavaScript;Exploring+AI+%26+Data+Analytics;Always+Learning+Something+New+%E2%9C%A8" alt="Typing animation"/>
-
-<br/><br/>
-
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="350" alt="Developer coding animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&lines=Hey+there%2C+I'm+Hansika+%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB;Girls+Who+Code+%F0%9F%92%96;Building+Ideas+Into+Reality+%F0%9F%9A%80;Next.js+%7C+React+%7C+JavaScript;Exploring+AI+%26+Data+Analytics+%E2%9C%A8" alt="Typing animation"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/github/followers/hansikakvig?label=Followers&style=for-the-badge&color=blue" alt="GitHub followers"/>
-<img src="https://komarev.com/ghpvc/?username=hansikakvig&style=for-the-badge&color=ff69b4" alt="Profile views"/>
-<img src="https://img.shields.io/badge/Open%20to-Opportunities-success?style=for-the-badge" alt="Open to opportunities"/>
+<img src="https://img.shields.io/github/followers/hansikakvig?label=Followers&style=for-the-badge&color=F75C7E&labelColor=2d2d44" alt="GitHub followers"/>
+<img src="https://komarev.com/ghpvc/?username=hansikakvig&style=for-the-badge&color=C471ED&label=Profile%20Views" alt="Profile views"/>
+<img src="https://img.shields.io/badge/Open%20to-Opportunities-12C2E9?style=for-the-badge&labelColor=2d2d44" alt="Open to opportunities"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
-
-<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding gif"/>
+## 🌸 About Me
 
 Hey! I'm **Hansika Vig** 👋, a Third-Year B.Tech Computer Engineering student at **Matoshri College of Engineering and Research Centre, Nashik**.
 
-I love developing modern websites, exploring emerging technologies and turning creative ideas into real-world digital experiences.
+I love building modern websites, exploring emerging technologies and turning creative ideas into real-world digital experiences. 💖
 
-- 🎓 B.Tech Computer Engineering | Expected **2028**
-- 💼 Web Developer Intern at **Brand and Beeyond**
-- 🌐 Interested in **Full Stack Web Development**
-- 🤖 Exploring **AI, Prompt Engineering & Data Analytics**
-- ☁️ Learning **Cloud Computing & AWS**
-- 💡 Love creating **interactive & responsive** websites
-- 🎯 Always learning, building and improving!
-
-<br clear="right"/>
+| | |
+|---|---|
+| 🎓 **Education** | B.Tech Computer Engineering \| Expected **2028** |
+| 💼 **Working As** | Web Developer Intern at **Brand and Beeyond** |
+| 🌐 **Interested In** | Full Stack Web Development |
+| 🤖 **Exploring** | AI, Prompt Engineering & Data Analytics |
+| ☁️ **Learning** | Cloud Computing & AWS |
+| 💡 **Love** | Creating interactive & responsive websites |
+| 🎯 **Motto** | Always learning, building and improving! |
 
 ---
 
@@ -63,40 +57,51 @@ I love developing modern websites, exploring emerging technologies and turning c
 ## 🛠️ Tech Stack & Skills
 
 ### 💻 Programming Languages
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js" alt="Java Python C++ JavaScript"/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### 🌐 Frontend & Web Development
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,bootstrap" alt="HTML CSS React Next.js Bootstrap"/>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### ⚙️ Backend & Database
-<img src="https://skillicons.dev/icons?i=nodejs,flask,mysql,mongodb" alt="Node.js Flask MySQL MongoDB"/>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### 📊 Data Analytics
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### ☁️ Cloud & Developer Tools
-<img src="https://skillicons.dev/icons?i=aws,git,github,vscode,vercel,figma" alt="AWS Git GitHub VS Code Vercel Figma"/>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ### ✨ Other Skills
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8A2BE2?style=flat-square)
-![AI Assisted Development](https://img.shields.io/badge/AI--Assisted%20Development-FF6F61?style=flat-square)
-![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-0A66C2?style=flat-square)
-![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning%20%26%20Visualization-2E8B57?style=flat-square)
-![Problem Solving](https://img.shields.io/badge/Problem%20Solving-F59E0B?style=flat-square)
-![Responsive Design](https://img.shields.io/badge/Responsive%20Web%20Design-E91E63?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-F75C7E?style=for-the-badge)
+![AI Assisted Development](https://img.shields.io/badge/AI--Assisted%20Development-C471ED?style=for-the-badge)
+![DSA](https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-12C2E9?style=for-the-badge)
+![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning%20%26%20Visualization-2E8B57?style=for-the-badge)
+![Problem Solving](https://img.shields.io/badge/Problem%20Solving-F59E0B?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Web%20Design-E91E63?style=for-the-badge)
 
 ---
 
 ## 🌟 Featured Projects | Professional Website Development
-
-<div align="center">
-<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="120" alt="Projects gif"/>
-</div>
 
 ### 01. 🏔️ Touchwood Hillnest – 360° Virtual Tour
 
@@ -111,11 +116,9 @@ An immersive, interactive 360° virtual tour of Touchwood Hillnest villas in Iga
 
 **Tech Stack:** Next.js | React | Three.js | JavaScript | CSS
 
-<div align="center">
 <a href="https://hillnest-3d-tour.vercel.app/">
-<img src="https://img.shields.io/badge/🚀%20Live%20Demo-Open%20360°%20Tour-brightgreen?style=for-the-badge" alt="Live demo"/>
+<img src="https://img.shields.io/badge/🚀%20Live%20Demo-Open%20360°%20Tour-F75C7E?style=for-the-badge&labelColor=2d2d44" alt="Live demo"/>
 </a>
-</div>
 
 ---
 
@@ -165,13 +168,25 @@ Website development and frontend improvements for Brand and Beeyond.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hansikakvig&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hansikakvig&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=hansikakvig&show_icons=true&hide_border=true&count_private=true&bg_color=1a1b27&title_color=F75C7E&icon_color=C471ED&text_color=ffffff" alt="GitHub stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hansikakvig&layout=compact&hide_border=true&bg_color=1a1b27&title_color=F75C7E&text_color=ffffff" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com/?user=hansikakvig&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img width="70%" src="https://streak-stats.demolab.com/?user=hansikakvig&hide_border=true&background=1a1b27&stroke=F75C7E&ring=F75C7E&fire=C471ED&currStreakLabel=F75C7E&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=cccccc" alt="GitHub streak"/>
 
+</div>
+
+### 🏆 Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=hansikakvig&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub trophies"/>
+</div>
+
+### 📈 Contribution Activity
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hansikakvig&bg_color=1a1b27&color=F75C7E&line=C471ED&point=ffffff&area=true&area_color=C471ED&hide_border=true" alt="Contribution graph" width="100%"/>
 </div>
 
 ---
@@ -200,12 +215,10 @@ Website development and frontend improvements for Brand and Beeyond.
 
 <br/><br/>
 
-<img src="https://media.giphy.com/media/Lp8L4K4dZ1lXG/giphy.gif" width="80" alt="Thank you gif"/>
-
-### 💜 Thanks for Visiting My Profile!
+### 💜 Thanks for Visiting My Profile! 🌸
 
 **"Dream it. Build it. Improve it. Repeat."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F75C7E,50:C471ED,100:12C2E9&height=130&section=footer" width="100%" alt="Footer"/>
 
 </div>
