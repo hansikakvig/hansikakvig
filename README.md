@@ -1,5 +1,9 @@
-# 👋 Hey there! I'm Hansika Vig
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Hey%20there!%20I'm%20Hansika%20Vig%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="Header"/>
+
+<!-- Coding GIF (top) -->
+<img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="400" alt="Coding animation"/>
 
 <h3>💻 Computer Engineering Student | Web Developer | Data Analytics Enthusiast</h3>
 
@@ -92,6 +96,14 @@ I'm passionate about developing modern websites, exploring emerging technologies
 - Data Cleaning & Visualization
 - Problem Solving
 - Responsive Web Design
+
+<!-- Second GIF (middle) -->
+<div align="center">
+<br/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Developer at work"/>
+<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=C471ED&center=true&vCenter=true&width=500&lines=Coffee+%E2%98%95+%2B+Code+%F0%9F%92%BB+%3D+Magic+%E2%9C%A8;Turning+ideas+into+websites+%F0%9F%9A%80" alt="Typing line"/>
+</div>
 
 ---
 
@@ -196,6 +208,6 @@ Website development and frontend improvements for Brand and Beeyond.
 
 **"Dream it. Build it. Improve it. Repeat."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="Animated footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="Animated footer"/>
 
 </div>
